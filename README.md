@@ -2,6 +2,12 @@
 
 > MILK BRAWL / V9.0 —— 奶系格斗俱乐部出品
 
+[![HTML5 Canvas](https://img.shields.io/badge/HTML5-Canvas-339933?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) [![Vanilla JS](https://img.shields.io/badge/JavaScript-Vanilla-f7df1e?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Single File](https://img.shields.io/badge/single--file-offline-blue)](https://github.com/ttc456/milk-brawl) [![Play Online](https://img.shields.io/badge/play-online-2ea44f)](https://ttc456.github.io/milk-brawl/)
+
+**Milk Brawl** is a single-file, offline HTML5 Canvas fighting game with six characters, local 2-player, AI matches and a side-scrolling adventure mode. No dependencies, no build step — just open the HTML file in a browser.
+
+🚀 **在线试玩 / Play online**：<https://ttc456.github.io/milk-brawl/>
+
 一款 **单文件、离线可玩** 的 HTML5 2D 格斗小游戏。六位奶系伙伴在海岛上展开对决，也可以踏上「奶岛大冒险」闯关之旅。所有素材（角色立绘、表情包、音效）都内嵌在 HTML 文件中，双击即可在浏览器里开玩，无需安装、无需联网。
 
 **V9 重点**：新增第六位角色 **奶直升机**，重新平衡六位角色的血量/伤害/冷却，补全对空机制解决空中压制，升级选角六边形实力图与四张动态地图。
